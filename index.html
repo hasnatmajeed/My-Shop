@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecommerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">MyShop</h1>
+      <div class="cart-icon">
+        🛒 <span id="cart-count">0</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Search -->
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search products...">
+    <button id="search-btn">Search</button>
+  </div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h1>Products</h1>
+    <div id="product-list" class="product-grid">
+      <!-- Dynamically generated -->
+    </div>
+
+    <!-- Cart Section -->
+    <h2>Shopping Cart</h2>
+    <div id="cart-items">
+      <p id="empty-carts" class="hidden">Your cart is empty</p>
+      <table id="cart-table" class="hidden">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- Checkout -->
+    <div id="cart-total" class="hidden">
+      <p>Total: <span id="total-price">$0.00</span></p>
+      <button id="checkout-btn">Checkout</button> 
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyShop. All rights reserved.</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
